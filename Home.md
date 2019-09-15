@@ -1,4 +1,7 @@
 Welcome to the devops wiki!
+## Principal scheme:
+![](https://i.imgur.com/OFHnvtv.png)
+
 
 ## Deployment screens:
 
